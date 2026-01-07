@@ -8,14 +8,14 @@ import { clx } from "#/libs/utils";
 const fontSans = Inter({ variable: "--font-inter", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-	title: "Next.js App",
-	description: "A simple Next.js app with Tailwind CSS and TypeScript",
+  title: "SSE Chat AI",
+  description: "A simple chat ai app with Tailwind CSS and TypeScript",
 };
 
 export default function RootLayout({ children }: React.PropsWithChildren) {
-	return (
-		<html lang="en" data-theme="light">
-			<body className={clx(fontSans.variable, "antialiased")}>{children}</body>
-		</html>
-	);
+  return (
+    <html lang="en" data-theme="light">
+      <body className={clx(fontSans.variable, "antialiased")}>{children}</body>
+    </html>
+  );
 }
