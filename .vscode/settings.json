@@ -67,5 +67,8 @@
             "quickfix.biome": "explicit",
             "source.organizeImports.biome": "explicit"
         }
-    }
+    },
+    "conventionalCommits.scopes": [
+        "api"
+    ]
 }

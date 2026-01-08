@@ -5,9 +5,10 @@ import { useState } from "react";
 
 interface ChatInputProps {
   onSendChat: (message: string) => void;
+  isLoading?: boolean;
 }
 
-export default function ChatInput({ onSendChat }: ChatInputProps) {
+export default function ChatInput({ onSendChat, isLoading }: ChatInputProps) {
   const [message, setMessage] = useState("");
 
   const handleSendChat = () => {
@@ -27,11 +28,11 @@ export default function ChatInput({ onSendChat }: ChatInputProps) {
               handleSendChat();
             }
           }}
-          placeholder="Masukan pertayaan anda"
+          placeholder="Type your message here..."
           containerClassName="flex-1"
         />
-        <Button disabled={!message.trim()} onClick={handleSendChat}>
-          Kirim
+        <Button isLoading={isLoading} disabled={!message.trim()} onClick={handleSendChat}>
+          Send
         </Button>
       </div>
     </div>
